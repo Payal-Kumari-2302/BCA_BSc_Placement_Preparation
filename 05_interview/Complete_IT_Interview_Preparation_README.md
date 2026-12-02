@@ -1014,3 +1014,540 @@ StringReader reader = new StringReader("Hello Java");
 - ⭐⭐⭐ JDBC
 - ⭐⭐ JIT Compiler, ClassLoader and Packages
 - ⭐⭐ final, finally and finalize
+
+
+----
+
+
+# 📚 Technical Interview Preparation – DBMS, OS & CN
+
+**Target Companies:** TCS, Wipro, Infosys, Accenture, Cognizant, Deloitte, Genpact & Other IT Companies.
+
+This README contains important technical interview questions for BCA students and freshers preparing for on-campus and off-campus placements.
+
+⭐ = High Priority / Frequently Asked
+
+# 🔴 PART 1: DBMS (Database Management System)
+
+## A. DBMS Fundamentals
+
+### 1. ⭐ What is DBMS?
+**Definition:** DBMS is software used to store, manage, organize, and retrieve data efficiently.
+
+**Example:** MySQL, Oracle.
+
+**Real-World Example:** A college manages student records using DBMS.
+
+### 2. ⭐ What is RDBMS?
+**Definition:** RDBMS stores data in related tables consisting of rows and columns.
+
+**Example:** MySQL, PostgreSQL.
+
+**Real-World Example:** A bank maintains customer and account records in related tables.
+
+### 3. ⭐ Difference Between DBMS and RDBMS?
+**Definition:** DBMS manages data, while RDBMS organizes data into related tables.
+
+**Example:** File-based database vs MySQL.
+
+### 4. ⭐ What is a Database?
+**Definition:** A database is an organized collection of related data.
+
+**Example:** Student database.
+
+**Real-World Example:** A college database stores student information.
+
+### 5. ⭐ What is an Entity?
+**Definition:** An entity is a real-world object that can be uniquely identified.
+
+**Example:** Student, Teacher, Employee.
+
+**Real-World Example:** A student is an entity in a college database.
+
+### 6. ⭐ What is an Attribute?
+**Definition:** An attribute is a property or characteristic of an entity.
+
+**Example:** Student_ID, Name, Age.
+
+**Real-World Example:** A student's name and age are attributes.
+
+### 7. What is a Record?
+**Definition:** A record is a collection of related fields representing one complete entry.
+
+**Example:** One student's complete details.
+
+**Real-World Example:** A student's ID, name, and age stored together.
+
+### 8. What is a Field?
+**Definition:** A field is a single data item or column in a database table.
+
+**Example:** Student_Name.
+
+**Real-World Example:** The name column in a student table.
+
+## B. Keys and Relationships
+
+### 9. ⭐ What is a Primary Key?
+**Definition:** A primary key uniquely identifies each record and cannot contain NULL values.
+
+**Example:** Student_ID.
+
+### 10. ⭐ What is a Foreign Key?
+**Definition:** A foreign key connects tables by referring to a key in another table.
+
+**Example:** Department_ID.
+
+### 11. What is a Candidate Key?
+**Definition:** A candidate key is a column or combination of columns that can uniquely identify a record.
+
+**Example:** Student_ID, Email_ID.
+
+### 12. What is a Composite Key?
+**Definition:** A composite key uses two or more columns together to identify a record uniquely.
+
+**Example:** Student_ID + Course_ID.
+
+### 13. ⭐ What is an ER Model?
+**Definition:** An ER model represents entities, attributes, and relationships in a database.
+
+**Example:** Student and Course entities.
+
+### 14. ⭐ What are the Types of Relationships?
+**Definition:** Relationships describe how entities are connected.
+
+- One-to-One (1:1)
+- One-to-Many (1:M)
+- Many-to-Many (M:N)
+
+**Example:** One department has many students.
+
+## C. Important DBMS Concepts
+
+### 15. ⭐ What is Normalization?
+**Definition:** Normalization organizes data to reduce redundancy and improve consistency.
+
+**Example:** Separating student and department details.
+
+### 16. What is Denormalization?
+**Definition:** Denormalization combines data to improve retrieval performance.
+
+**Example:** Combining frequently accessed information.
+
+### 17. ⭐ What is Data Redundancy?
+**Definition:** Data redundancy means storing the same data unnecessarily multiple times.
+
+**Example:** Repeating student details in multiple records.
+
+### 18. ⭐ What are ACID Properties?
+**Definition:** ACID properties ensure reliable and consistent database transactions.
+
+- Atomicity – All or nothing.
+- Consistency – Maintains valid data.
+- Isolation – Transactions work independently.
+- Durability – Changes remain permanent.
+
+**Example:** A bank money transfer.
+
+### 19. ⭐ What is a Transaction?
+**Definition:** A transaction is a group of database operations performed as one logical unit.
+
+**Example:** Money transfer between accounts.
+
+### 20. What is Data Integrity?
+**Definition:** Data integrity ensures that data remains accurate and consistent.
+
+**Example:** Maintaining correct student records.
+
+### 21. What is a View?
+**Definition:** A view is a virtual table based on selected data from one or more tables.
+
+**Example:** Showing only student names and IDs.
+
+### 22. What is an Index?
+**Definition:** An index is a data structure that helps retrieve database records faster.
+
+**Example:** An index on Student_ID.
+
+### 23. What is Data Abstraction?
+**Definition:** Data abstraction hides unnecessary database details from users.
+
+**Types:**
+- Physical Level
+- Logical Level
+- View Level
+
+**Example:** Students see their marks without knowing how they are stored.
+
+### 24. What is Schema?
+**Definition:** Schema is the overall structure or design of a database.
+
+**Example:** Student table structure.
+
+### 25. What is an Instance?
+**Definition:** An instance is the actual data stored in a database at a particular time.
+
+**Example:** Current student records.
+
+### 26. What is Data Independence?
+**Definition:** Data independence allows changes at one database level without affecting another level.
+
+**Types:** Physical and Logical.
+
+**Example:** Changing storage methods without affecting applications.
+
+### 27. What is a Data Dictionary?
+**Definition:** A data dictionary stores information about database structures and elements.
+
+**Example:** Table names and column types.
+
+### 28. What is a Data Warehouse?
+**Definition:** A data warehouse stores historical data for analysis and reporting.
+
+**Example:** A company analyzes previous years' sales.
+
+---
+
+# 🔴 PART 2: OPERATING SYSTEM (OS)
+
+## A. OS Fundamentals
+
+### 1. ⭐ What is an Operating System?
+**Definition:** An operating system is system software that manages computer hardware and software resources.
+
+**Example:** Windows, Linux, macOS.
+
+**Real-World Example:** Windows manages applications, memory, and hardware.
+
+### 2. ⭐ What are the Main Functions of an OS?
+**Definition:** An OS manages processes, memory, files, devices, and security.
+
+**Example:** Running applications and managing RAM.
+
+### 3. ⭐ What are the Types of Operating Systems?
+**Definition:** Operating systems are classified based on how they manage tasks and resources.
+
+- Batch OS
+- Time-Sharing OS
+- Distributed OS
+- Real-Time OS
+- Multiprocessing OS
+
+**Example:** Windows, Linux.
+
+### 4. ⭐ What is a Process?
+**Definition:** A process is a program currently being executed.
+
+**Example:** Running Chrome.
+
+### 5. ⭐ What is a Thread?
+**Definition:** A thread is the smallest unit of execution within a process.
+
+**Example:** Multiple threads handling browser activities.
+
+### 6. ⭐ Difference Between Process and Thread?
+**Definition:** A process has its own memory space, while threads within a process share memory.
+
+**Example:** Chrome and Notepad are separate processes.
+
+### 7. ⭐ What is Multitasking?
+**Definition:** Multitasking allows an OS to run multiple tasks seemingly at the same time.
+
+**Example:** Listening to music while browsing.
+
+### 8. What is Multiprocessing?
+**Definition:** Multiprocessing uses multiple CPUs or processor cores to execute processes.
+
+**Example:** Running tasks on multiple CPU cores.
+
+### 9. ⭐ What is Multithreading?
+**Definition:** Multithreading allows multiple threads within a process to execute concurrently.
+
+**Example:** A browser loads a page while downloading a file.
+
+### 10. ⭐ What is a Kernel?
+**Definition:** Kernel is the core part of an OS that manages hardware and system resources.
+
+**Example:** Managing CPU and memory.
+
+### 11. ⭐ What are System Calls?
+**Definition:** System calls allow programs to request services from the operating system.
+
+**Example:** File access and process creation.
+
+## B. Process and Memory Management
+
+### 12. ⭐ What is CPU Scheduling?
+**Definition:** CPU scheduling selects which process gets CPU time next.
+
+**Algorithms:** FCFS, SJF, Round Robin.
+
+**Example:** Selecting the next process for execution.
+
+### 13. ⭐ What is Deadlock?
+**Definition:** Deadlock occurs when processes wait indefinitely for resources held by each other.
+
+**Example:** Two processes waiting for each other's resources.
+
+### 14. What are the Four Conditions of Deadlock?
+**Definition:** Four conditions must occur together for deadlock.
+
+- Mutual Exclusion
+- Hold and Wait
+- No Preemption
+- Circular Wait
+
+### 15. ⭐ What is Paging?
+**Definition:** Paging divides virtual memory into fixed-size pages and physical memory into frames.
+
+**Example:** Dividing a process into equal-sized pages.
+
+### 16. ⭐ What is Virtual Memory?
+**Definition:** Virtual memory uses secondary storage to extend the available memory space.
+
+**Example:** Running applications when RAM is insufficient.
+
+### 17. ⭐ What is Fragmentation?
+**Definition:** Fragmentation occurs when memory is wasted or divided into unusable spaces.
+
+**Types:** Internal and External Fragmentation.
+
+### 18. What is Context Switching?
+**Definition:** Context switching saves one process state and switches CPU execution to another.
+
+**Example:** Switching between applications.
+
+### 19. ⭐ What is a Semaphore?
+**Definition:** A semaphore controls access to shared resources by multiple processes or threads.
+
+**Example:** Controlling access to a shared printer.
+
+### 20. ⭐ What is a Mutex?
+**Definition:** A mutex is a locking mechanism that allows only one thread to access a shared resource at a time.
+
+**Example:** Protecting a shared file from simultaneous updates.
+
+### 21. ⭐ What is Starvation?
+**Definition:** Starvation occurs when a process waits indefinitely because other processes continuously get resources.
+
+**Example:** A low-priority process never gets CPU time.
+
+### 22. ⭐ What is IPC?
+**Definition:** Inter-Process Communication allows processes to exchange data and coordinate with each other.
+
+**Example:** Pipes and shared memory.
+
+### 23. ⭐ What is a Page Replacement Algorithm?
+**Definition:** It decides which memory page should be removed when a new page needs to be loaded.
+
+**Example:** FIFO and LRU.
+
+### 24. What is FIFO Page Replacement?
+**Definition:** FIFO removes the page that entered memory first.
+
+**Example:** Removing the oldest loaded page.
+
+### 25. What is LRU Page Replacement?
+**Definition:** LRU removes the page that has not been used for the longest time.
+
+**Example:** Replacing the least recently accessed page.
+
+### 26. What is Booting?
+**Definition:** Booting is the process of starting a computer and loading its operating system.
+
+**Types:** Cold Booting and Warm Booting.
+
+**Example:** Starting or restarting a computer.
+
+---
+
+# 🔴 PART 3: COMPUTER NETWORKS (CN)
+
+## A. Network Fundamentals
+
+### 1. ⭐ What is a Computer Network?
+**Definition:** A computer network is a group of connected devices that communicate and share resources.
+
+**Example:** LAN and WAN.
+
+**Real-World Example:** Computers connected in a college lab.
+
+### 2. ⭐ What are the Types of Networks?
+**Definition:** Networks are classified based on their geographical coverage.
+
+- PAN – Personal Area Network.
+- LAN – Local Area Network.
+- MAN – Metropolitan Area Network.
+- WAN – Wide Area Network.
+
+**Example:** Bluetooth (PAN), Office Network (LAN), Internet (WAN).
+
+### 3. ⭐ What is the OSI Model?
+**Definition:** The OSI model is a seven-layer reference model that explains network communication.
+
+**Seven Layers:**
+1. Physical
+2. Data Link
+3. Network
+4. Transport
+5. Session
+6. Presentation
+7. Application
+
+**Example:** Explains how data travels between computers.
+
+### 4. ⭐ What is the TCP/IP Model?
+**Definition:** TCP/IP is a networking model used for communication over the Internet.
+
+**Four Layers:**
+1. Application
+2. Transport
+3. Internet
+4. Network Access
+
+### 5. ⭐ Difference Between OSI and TCP/IP Model?
+**Definition:** OSI has seven layers, whereas TCP/IP commonly has four layers.
+
+**Example:** OSI is a reference model; TCP/IP is used for practical networking.
+
+### 6. ⭐ What is an IP Address?
+**Definition:** An IP address is a logical address used to identify a device on an IP network.
+
+**Example:** 192.168.1.1.
+
+### 7. ⭐ Difference Between IPv4 and IPv6?
+**Definition:** IPv4 uses 32-bit addresses, while IPv6 uses 128-bit addresses.
+
+**Example:**
+- IPv4: 192.168.1.1
+- IPv6: 2001:db8::1
+
+### 8. ⭐ What is a MAC Address?
+**Definition:** A MAC address is a hardware address used to identify a network interface.
+
+**Example:** 00:1A:2B:3C:4D:5E.
+
+### 9. ⭐ What is a Protocol?
+**Definition:** A protocol is a set of rules that controls communication between network devices.
+
+**Example:** HTTP, FTP, TCP.
+
+## B. Network Protocols and Devices
+
+### 10. ⭐ Difference Between TCP and UDP?
+**Definition:** TCP is connection-oriented and reliable, while UDP is connectionless and faster.
+
+**Example:** TCP – File transfer; UDP – Live streaming.
+
+### 11. ⭐ What are HTTP and HTTPS?
+**Definition:** HTTP transfers web data, while HTTPS provides encrypted communication using TLS.
+
+**Example:** HTTP and HTTPS websites.
+
+### 12. ⭐ What is DNS?
+**Definition:** DNS translates domain names into IP addresses.
+
+**Example:** Resolving google.com to an IP address.
+
+### 13. ⭐ What is a Router?
+**Definition:** A router connects different networks and forwards data packets between them.
+
+**Example:** Wi-Fi router.
+
+### 14. ⭐ Difference Between Hub, Switch and Router?
+**Definition:**
+- Hub – Sends data to all connected devices.
+- Switch – Forwards data to the intended device within a LAN.
+- Router – Connects different networks.
+
+**Example:** A switch connects office computers, while a router connects the office network to the Internet.
+
+### 15. ⭐ What is a Firewall?
+**Definition:** A firewall monitors and filters network traffic based on security rules.
+
+**Example:** Windows Defender Firewall.
+
+### 16. What is Static IP?
+**Definition:** A static IP address remains fixed unless manually changed.
+
+**Example:** A server uses a fixed IP address.
+
+### 17. What is Dynamic IP?
+**Definition:** A dynamic IP address is automatically assigned and may change over time.
+
+**Example:** A router assigns an IP to your phone.
+
+### 18. ⭐ Difference Between Public IP and Private IP?
+**Definition:** A public IP is used for Internet communication, while a private IP is used within local networks.
+
+**Example:** A router has a public IP and assigns private IPs to home devices.
+
+### 19. ⭐ What is a Subnet Mask?
+**Definition:** A subnet mask separates the network and host portions of an IP address.
+
+**Example:** 255.255.255.0.
+
+### 20. ⭐ What is DHCP?
+**Definition:** DHCP automatically assigns IP addresses and network settings to devices.
+
+**Example:** A router automatically assigns an IP to your phone.
+
+### 21. What is ARP?
+**Definition:** ARP translates an IPv4 address into a MAC address within a local network.
+
+**Example:** Finding another device's MAC address.
+
+### 22. ⭐ What is Packet Switching?
+**Definition:** Packet switching divides data into packets that travel through a network.
+
+**Example:** Sending data over the Internet.
+
+### 23. What is Circuit Switching?
+**Definition:** Circuit switching establishes a dedicated communication path between two devices.
+
+**Example:** Traditional telephone communication.
+
+### 24. ⭐ What is Bandwidth?
+**Definition:** Bandwidth is the maximum data transfer capacity of a network.
+
+**Example:** A 100 Mbps Internet connection.
+
+### 25. ⭐ What is Latency?
+**Definition:** Latency is the time taken for data to travel from source to destination.
+
+**Example:** Delay during an online video call.
+
+### 26. ⭐ What are Transmission Modes?
+**Definition:** Transmission modes describe the direction of data communication.
+
+- Simplex – One-way communication.
+- Half Duplex – Both directions, one at a time.
+- Full Duplex – Both directions simultaneously.
+
+**Example:** Radio, Walkie-Talkie, Phone Call.
+
+### 27. ⭐ What is Network Topology?
+**Definition:** Network topology describes how devices are arranged and connected in a network.
+
+**Types:** Bus, Star, Ring, Mesh and Tree.
+
+**Example:** Computers connected through a central switch in Star Topology.
+
+---
+
+# 🎯 Final Interview Preparation Strategy
+
+| Subject | Questions |
+|---|---:|
+| DBMS | 28 |
+| Operating System | 26 |
+| Computer Networks | 27 |
+| **Total** | **81** |
+
+### Important Instructions
+- Prepare all ⭐ marked questions first.
+- Understand definitions and examples.
+- Practice explaining answers in your own words.
+- Focus on differences between related concepts.
+- Revise OSI layers, ACID properties, Deadlock, Keys, TCP vs UDP and Process vs Thread.
+
+**Target:** BCA Students | On-Campus Placements | Off-Campus Placements | IT Fresher Interviews
