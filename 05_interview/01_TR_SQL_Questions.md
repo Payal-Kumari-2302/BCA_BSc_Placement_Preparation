@@ -1,42 +1,36 @@
+# 💻 SQL Interview Questions & Answers
 
-# SQL Interview Questions & Answers
-### BCA Fresher | TCS | Wipro | Infosys | Accenture | Cognizant
-
-A collection of 50 important SQL interview questions with short definitions, simple explanations and practical examples.
+**Target Companies:** TCS | Wipro | Infosys | Accenture | Cognizant | Deloitte | Capgemini
 
 **Level:** Beginner to Intermediate  
-**Database:** MySQL
+**Database:** SQL  
+**Target:** BCA Students & Freshers
+
+⭐ Priority 1 – Must Prepare
+⭐⭐ Priority 2 – Important
+
+This README covers important SQL interview questions with short definitions, simple explanations and practical examples.
 
 ---
 
-## PART 1 – SQL Fundamentals (1–8)
+# PART 1 – SQL Fundamentals
 
-### 1. What is SQL?
-**Definition:** SQL (Structured Query Language) is used to store, manage and retrieve data from relational databases.
+### ⭐ 1. What is SQL?
+**Definition:** SQL (Structured Query Language) is used to store, retrieve and manipulate data in relational databases.
 
 **Example:**
 ```sql
 SELECT * FROM STUDENT;
 ```
 
-### 2. What is the difference between SQL and MySQL?
+### ⭐ 2. What is the difference between SQL and MySQL?
 
 | SQL | MySQL |
 |---|---|
-| SQL is a query language. | MySQL is an RDBMS. |
+| SQL is a query language. | MySQL is a relational database management system. |
 | Used to communicate with databases. | Used to store and manage data. |
 
-**Example:** SQL is used to write `SELECT` queries in MySQL.
-
-### 3. Difference between DBMS and RDBMS?
-
-| DBMS | RDBMS |
-|---|---|
-| Manages data. | Manages related data in tables. |
-| Relationships are not necessarily enforced. | Supports relationships using keys. |
-| Example: File-based systems. | Example: MySQL, Oracle. |
-
-### 4. What are the different types of SQL commands?
+### ⭐ 3. What are the different types of SQL commands?
 
 **Definition:** SQL commands are divided into five main categories.
 
@@ -48,38 +42,15 @@ SELECT * FROM STUDENT;
 | DCL | Controls permissions | GRANT, REVOKE |
 | TCL | Manages transactions | COMMIT, ROLLBACK, SAVEPOINT |
 
-### 5. Difference between DDL, DML, DQL, DCL and TCL?
-
-**Definition:** These categories define how SQL commands interact with databases.
-
-**Example:**
-```sql
-CREATE TABLE STUDENT(ID INT); -- DDL
-
-INSERT INTO STUDENT VALUES(1); -- DML
-
-SELECT * FROM STUDENT; -- DQL
-
-COMMIT; -- TCL
-```
-
-### 6. What is a Table, Row and Column?
+### ⭐ 4. What is a Table, Row and Column?
 
 - **Table:** Collection of related data.
 - **Row:** A single record.
 - **Column:** A specific attribute of data.
 
-**Example:**
+**Example:** STUDENT table contains student records with ID, NAME and AGE columns.
 
-| ID | NAME | AGE |
-|---|---|---|
-| 1 | Payal | 21 |
-| 2 | Rahul | 22 |
-
-Here, STUDENT is the table, each student is a row, and ID, NAME and AGE are columns.
-
-### 7. What is NULL in SQL?
-
+### ⭐ 5. What is NULL in SQL?
 **Definition:** NULL represents a missing or unknown value in a database.
 
 **Example:**
@@ -88,42 +59,26 @@ SELECT * FROM STUDENT
 WHERE AGE IS NULL;
 ```
 
-### 8. Difference between CHAR and VARCHAR?
+### ⭐⭐ 6. Difference between CHAR and VARCHAR?
 
 | CHAR | VARCHAR |
 |---|---|
 | Fixed-length string. | Variable-length string. |
 | Uses fixed storage length. | Uses storage based on actual data length, plus overhead. |
-| Suitable for fixed-size values. | Suitable for variable-size values. |
-
-**Example:**
-```sql
-NAME CHAR(10),
-CITY VARCHAR(50);
-```
 
 ---
 
-## PART 2 – SQL Commands (9–15)
+# PART 2 – SQL Commands
 
-### 9. Difference between DELETE, DROP and TRUNCATE?
+### ⭐ 7. Difference between DELETE, DROP and TRUNCATE?
 
 | DELETE | DROP | TRUNCATE |
 |---|---|---|
-| Deletes selected rows or all rows. | Deletes the entire table structure. | Removes all rows. |
+| Deletes rows. | Removes the entire table. | Removes all rows. |
 | Supports WHERE. | No WHERE. | No WHERE. |
 | Table remains. | Table is removed. | Table remains. |
 
-**Example:**
-```sql
-DELETE FROM STUDENT WHERE ID = 1;
-
-TRUNCATE TABLE STUDENT;
-
-DROP TABLE STUDENT;
-```
-
-### 10. Difference between INSERT and UPDATE?
+### ⭐ 8. Difference between INSERT and UPDATE?
 
 - **INSERT:** Adds new records.
 - **UPDATE:** Modifies existing records.
@@ -137,29 +92,18 @@ SET NAME = 'Priya'
 WHERE ID = 1;
 ```
 
-### 11. Difference between WHERE and HAVING?
+### ⭐ 9. Difference between WHERE and HAVING?
 
 | WHERE | HAVING |
 |---|---|
 | Filters individual rows. | Filters grouped results. |
 | Applied before GROUP BY. | Applied after GROUP BY. |
-| Normally used without aggregate conditions. | Commonly used with aggregate functions. |
+| Cannot directly use aggregate conditions. | Can use aggregate functions. |
 
-**Example:**
-```sql
-SELECT * FROM STUDENT
-WHERE MARKS > 70;
-
-SELECT DEPARTMENT, AVG(SALARY)
-FROM EMPLOYEE
-GROUP BY DEPARTMENT
-HAVING AVG(SALARY) > 30000;
-```
-
-### 12. Difference between ORDER BY and GROUP BY?
+### ⭐ 10. Difference between ORDER BY and GROUP BY?
 
 - **ORDER BY:** Sorts records.
-- **GROUP BY:** Groups records having common values.
+- **GROUP BY:** Groups records with common values.
 
 **Example:**
 ```sql
@@ -171,161 +115,34 @@ FROM EMPLOYEE
 GROUP BY DEPARTMENT;
 ```
 
-### 13. Difference between DISTINCT and UNIQUE?
+### ⭐⭐ 11. Difference between DISTINCT and UNIQUE?
 
 - **DISTINCT:** Removes duplicate values from query results.
-- **UNIQUE:** A constraint that prevents duplicate values in a column or column combination.
+- **UNIQUE:** A constraint that prevents duplicate values.
 
 **Example:**
 ```sql
 SELECT DISTINCT CITY FROM STUDENT;
-
-CREATE TABLE STUDENT(
-    EMAIL VARCHAR(100) UNIQUE
-);
 ```
 
-### 14. Difference between COMMIT and ROLLBACK?
+### ⭐⭐ 12. Difference between COMMIT and ROLLBACK?
 
-- **COMMIT:** Permanently saves the current transaction.
+- **COMMIT:** Saves transaction changes.
 - **ROLLBACK:** Undoes uncommitted transaction changes.
 
-**Example:**
-```sql
-START TRANSACTION;
+### ⭐⭐ 13. Difference between ALTER and UPDATE?
 
-UPDATE STUDENT
-SET MARKS = 90
-WHERE ID = 1;
-
-COMMIT;
-```
-
-### 15. Difference between ALTER and UPDATE?
-
-- **ALTER:** Changes the table structure.
-- **UPDATE:** Changes existing table data.
-
-**Example:**
-```sql
-ALTER TABLE STUDENT
-ADD EMAIL VARCHAR(100);
-
-UPDATE STUDENT
-SET EMAIL = 'payal@gmail.com'
-WHERE ID = 1;
-```
+- **ALTER:** Changes table structure.
+- **UPDATE:** Changes existing records.
 
 ---
 
-## PART 3 – Keys and Constraints (16–22)
+# PART 3 – SQL Operators and Functions
 
-### 16. What is a Primary Key?
+### ⭐ 14. Difference between IN and BETWEEN?
 
-**Definition:** A Primary Key uniquely identifies each record in a table. It cannot contain NULL or duplicate values.
-
-**Example:**
-```sql
-CREATE TABLE STUDENT(
-    ID INT PRIMARY KEY,
-    NAME VARCHAR(50)
-);
-```
-
-### 17. What is a Foreign Key?
-
-**Definition:** A Foreign Key connects two tables by referencing a candidate key, usually a Primary Key, in another table.
-
-**Example:**
-```sql
-CREATE TABLE DEPARTMENT(
-    DEPT_ID INT PRIMARY KEY
-);
-
-CREATE TABLE EMPLOYEE(
-    ID INT PRIMARY KEY,
-    DEPT_ID INT,
-    FOREIGN KEY(DEPT_ID)
-    REFERENCES DEPARTMENT(DEPT_ID)
-);
-```
-
-### 18. Difference between Primary Key and Unique Key?
-
-| Primary Key | Unique Key |
-|---|---|
-| Uniquely identifies records. | Prevents duplicate values. |
-| Cannot contain NULL. | NULL handling depends on DBMS. |
-| Only one per table. | Multiple allowed per table. |
-
-**Example:**
-```sql
-CREATE TABLE STUDENT(
-    ID INT PRIMARY KEY,
-    EMAIL VARCHAR(100) UNIQUE
-);
-```
-
-### 19. Difference between Primary Key and Foreign Key?
-
-| Primary Key | Foreign Key |
-|---|---|
-| Uniquely identifies records. | Establishes relationships. |
-| Cannot be NULL. | Can contain NULL unless restricted. |
-| No duplicate values. | Duplicate values are allowed. |
-
-### 20. What are SQL Constraints?
-
-**Definition:** Constraints are rules applied to table columns to maintain data accuracy and integrity.
-
-**Types:** PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, CHECK, DEFAULT.
-
-### 21. Explain NOT NULL, UNIQUE, CHECK and DEFAULT.
-
-| Constraint | Purpose |
-|---|---|
-| NOT NULL | Prevents NULL values. |
-| UNIQUE | Prevents duplicate values. |
-| CHECK | Validates a condition. |
-| DEFAULT | Provides a default value. |
-
-**Example:**
-```sql
-CREATE TABLE STUDENT(
-    ID INT PRIMARY KEY,
-    NAME VARCHAR(50) NOT NULL,
-    EMAIL VARCHAR(100) UNIQUE,
-    AGE INT CHECK(AGE >= 18),
-    CITY VARCHAR(50) DEFAULT 'Pakur'
-);
-```
-
-### 22. Can a table have multiple Primary Keys and Foreign Keys?
-
-**Answer:**
-- A table can have only one PRIMARY KEY constraint.
-- A Primary Key can contain multiple columns (Composite Primary Key).
-- A table can have multiple FOREIGN KEY constraints.
-
-**Example:**
-```sql
-CREATE TABLE STUDENT(
-    ID INT PRIMARY KEY,
-    DEPT_ID INT,
-    COURSE_ID INT,
-    FOREIGN KEY(DEPT_ID) REFERENCES DEPARTMENT(DEPT_ID),
-    FOREIGN KEY(COURSE_ID) REFERENCES COURSE(COURSE_ID)
-);
-```
-
----
-
-## PART 4 – SQL Operators and Functions (23–29)
-
-### 23. Difference between IN and BETWEEN?
-
-- **IN:** Checks whether a value matches any value in a list.
-- **BETWEEN:** Checks whether a value falls within an inclusive range.
+- **IN:** Checks values against a given list.
+- **BETWEEN:** Checks values within an inclusive range.
 
 **Example:**
 ```sql
@@ -336,7 +153,7 @@ SELECT * FROM STUDENT
 WHERE MARKS BETWEEN 60 AND 90;
 ```
 
-### 24. What is the LIKE Operator?
+### ⭐ 15. What is the LIKE Operator?
 
 **Definition:** LIKE is used for pattern matching in SQL.
 
@@ -347,42 +164,21 @@ WHERE MARKS BETWEEN 60 AND 90;
 ```sql
 SELECT * FROM STUDENT
 WHERE NAME LIKE 'P%';
-
-SELECT * FROM STUDENT
-WHERE NAME LIKE '_a%';
 ```
 
-### 25. Difference between AND, OR and NOT?
+### ⭐ 16. Difference between AND, OR and NOT?
 
 - **AND:** All conditions must be true.
 - **OR:** At least one condition must be true.
 - **NOT:** Reverses a condition.
 
-**Example:**
-```sql
-SELECT * FROM STUDENT
-WHERE AGE > 18 AND MARKS > 70;
-
-SELECT * FROM STUDENT
-WHERE CITY = 'Ranchi' OR CITY = 'Delhi';
-
-SELECT * FROM STUDENT
-WHERE NOT CITY = 'Delhi';
-```
-
-### 26. What are Aggregate Functions?
+### ⭐ 17. What are Aggregate Functions?
 
 **Definition:** Aggregate functions perform calculations on multiple rows and return a single result per group.
 
-**Examples:** COUNT(), SUM(), AVG(), MIN(), MAX().
+**Functions:** COUNT(), SUM(), AVG(), MIN(), MAX().
 
-```sql
-SELECT COUNT(*) FROM STUDENT;
-SELECT SUM(MARKS) FROM STUDENT;
-SELECT AVG(MARKS) FROM STUDENT;
-```
-
-### 27. Explain COUNT(), SUM(), AVG(), MIN() and MAX().
+### ⭐ 18. Explain COUNT(), SUM(), AVG(), MIN() and MAX().
 
 | Function | Purpose |
 |---|---|
@@ -392,32 +188,40 @@ SELECT AVG(MARKS) FROM STUDENT;
 | MIN() | Returns minimum value. |
 | MAX() | Returns maximum value. |
 
-**Example:**
-```sql
-SELECT
-COUNT(*) AS TOTAL,
-SUM(SALARY) AS TOTAL_SALARY,
-AVG(SALARY) AS AVG_SALARY,
-MIN(SALARY) AS MIN_SALARY,
-MAX(SALARY) AS MAX_SALARY
-FROM EMPLOYEE;
-```
-
-### 28. Difference between COUNT(*) and COUNT(column_name)?
+### ⭐ 19. Difference between COUNT(*) and COUNT(column_name)?
 
 - **COUNT(*):** Counts all rows.
-- **COUNT(column_name):** Counts only non-NULL values in that column.
+- **COUNT(column):** Counts only non-NULL values.
 
-**Example:**
-```sql
-SELECT COUNT(*) FROM STUDENT;
+### ⭐⭐ 20. What are String Functions in SQL?
 
-SELECT COUNT(EMAIL) FROM STUDENT;
-```
+**Definition:** String functions are used to manipulate text values.
 
-### 29. How do you handle NULL values using IFNULL() and COALESCE()?
+| Function | Purpose |
+|---|---|
+| UPPER() | Converts text to uppercase. |
+| LOWER() | Converts text to lowercase. |
+| LENGTH() | Returns string length in bytes in MySQL. |
+| CONCAT() | Combines strings. |
+| SUBSTRING() | Extracts part of a string. |
+| TRIM() | Removes leading and trailing spaces. |
 
-- **IFNULL():** Returns an alternative value if the expression is NULL (MySQL).
+### ⭐⭐ 21. What are Date Functions in SQL?
+
+**Definition:** Date functions are used to work with date and time values.
+
+| Function | Purpose |
+|---|---|
+| CURDATE() | Returns current date. |
+| NOW() | Returns current date and time. |
+| YEAR() | Extracts year. |
+| MONTH() | Extracts month. |
+| DAY() | Extracts day. |
+| DATEDIFF() | Calculates difference between dates. |
+
+### ⭐⭐ 22. How do you handle NULL values using IFNULL() and COALESCE()?
+
+- **IFNULL():** Returns an alternative value if the expression is NULL.
 - **COALESCE():** Returns the first non-NULL value from a list.
 
 **Example:**
@@ -431,21 +235,13 @@ FROM STUDENT;
 
 ---
 
-## PART 5 – Joins (30–36)
+# PART 4 – SQL Joins
 
-### 30. What is a JOIN in SQL?
+### ⭐ 23. What is a JOIN in SQL?
 
 **Definition:** JOIN combines records from two or more tables using related columns.
 
-**Example:**
-```sql
-SELECT *
-FROM EMPLOYEE E
-INNER JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID;
-```
-
-### 31. What is INNER JOIN?
+### ⭐ 24. What is INNER JOIN?
 
 **Definition:** Returns only matching records from both tables.
 
@@ -457,52 +253,21 @@ INNER JOIN DEPARTMENT D
 ON E.DEPT_ID = D.DEPT_ID;
 ```
 
-### 32. What is LEFT JOIN?
+### ⭐ 25. What is LEFT JOIN?
 
-**Definition:** Returns all records from the left table and matching records from the right table. Unmatched right-side values become NULL.
+**Definition:** Returns all records from the left table and matching records from the right table.
 
-**Example:**
-```sql
-SELECT E.NAME, D.DEPT_NAME
-FROM EMPLOYEE E
-LEFT JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID;
-```
-
-### 33. What is RIGHT JOIN?
+### ⭐ 26. What is RIGHT JOIN?
 
 **Definition:** Returns all records from the right table and matching records from the left table.
 
-**Example:**
-```sql
-SELECT E.NAME, D.DEPT_NAME
-FROM EMPLOYEE E
-RIGHT JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID;
-```
-
-### 34. What is FULL OUTER JOIN?
+### ⭐⭐ 27. What is FULL OUTER JOIN?
 
 **Definition:** Returns matching and non-matching records from both tables.
 
-**Example:**
-```sql
-SELECT *
-FROM EMPLOYEE E
-LEFT JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID
+**Note:** MySQL does not directly support FULL OUTER JOIN. It can be simulated using LEFT JOIN, RIGHT JOIN and UNION.
 
-UNION
-
-SELECT *
-FROM EMPLOYEE E
-RIGHT JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID;
-```
-
-*Note: MySQL does not directly support FULL OUTER JOIN. UNION of LEFT and RIGHT JOIN can simulate it.*
-
-### 35. What is SELF JOIN?
+### ⭐⭐ 28. What is SELF JOIN?
 
 **Definition:** SELF JOIN joins a table with itself.
 
@@ -515,19 +280,25 @@ JOIN EMPLOYEE M
 ON E.MANAGER_ID = M.ID;
 ```
 
-### 36. Difference between INNER JOIN and LEFT JOIN?
+### ⭐ 29. Difference between INNER JOIN and LEFT JOIN?
 
 | INNER JOIN | LEFT JOIN |
 |---|---|
 | Returns matching records only. | Returns all left-table records. |
 | Excludes unmatched records. | Includes unmatched left records. |
-| Used for matching data. | Used when all left records are needed. |
+
+### ⭐⭐ 30. Difference between LEFT JOIN and RIGHT JOIN?
+
+| LEFT JOIN | RIGHT JOIN |
+|---|---|
+| Returns all left-table records. | Returns all right-table records. |
+| Unmatched right values become NULL. | Unmatched left values become NULL. |
 
 ---
 
-## PART 6 – Subqueries and Grouping (37–42)
+# PART 5 – Subqueries and Grouping
 
-### 37. What is a Subquery?
+### ⭐ 31. What is a Subquery?
 
 **Definition:** A Subquery is a query written inside another SQL query.
 
@@ -541,108 +312,42 @@ WHERE SALARY > (
 );
 ```
 
-### 38. Difference between JOIN and Subquery?
+### ⭐⭐ 32. Difference between JOIN and Subquery?
 
 | JOIN | Subquery |
 |---|---|
-| Combines data from multiple tables. | Uses one query inside another. |
-| Often useful for retrieving related columns. | Useful for filtering or calculating values. |
+| Combines data from multiple tables. | Uses a query inside another query. |
+| Retrieves related columns. | Useful for filtering and calculations. |
 
-**Example:**
-```sql
--- JOIN
-SELECT E.NAME, D.DEPT_NAME
-FROM EMPLOYEE E
-JOIN DEPARTMENT D
-ON E.DEPT_ID = D.DEPT_ID;
+### ⭐⭐ 33. What is a Correlated Subquery?
 
--- SUBQUERY
-SELECT *
-FROM EMPLOYEE
-WHERE SALARY > (SELECT AVG(SALARY) FROM EMPLOYEE);
-```
+**Definition:** A Correlated Subquery depends on the outer query and is logically evaluated for its rows.
 
-### 39. What is a Correlated Subquery?
+### ⭐ 34. Difference between WHERE and HAVING with GROUP BY?
 
-**Definition:** A Correlated Subquery depends on the outer query and executes logically for each outer row.
+- **WHERE:** Filters rows before grouping.
+- **HAVING:** Filters groups after grouping.
 
-**Example:**
-```sql
-SELECT E1.*
-FROM EMPLOYEE E1
-WHERE SALARY > (
-    SELECT AVG(E2.SALARY)
-    FROM EMPLOYEE E2
-    WHERE E2.DEPT_ID = E1.DEPT_ID
-);
-```
-
-### 40. Difference between WHERE and HAVING with GROUP BY?
-
-- WHERE filters rows before grouping.
-- HAVING filters groups after grouping.
-
-**Example:**
-```sql
-SELECT DEPT_ID, AVG(SALARY)
-FROM EMPLOYEE
-WHERE SALARY > 10000
-GROUP BY DEPT_ID
-HAVING AVG(SALARY) > 30000;
-```
-
-### 41. Difference between UNION and UNION ALL?
+### ⭐ 35. Difference between UNION and UNION ALL?
 
 | UNION | UNION ALL |
 |---|---|
 | Combines query results. | Combines query results. |
-| Removes duplicate rows. | Keeps duplicate rows. |
-| Usually requires extra work to remove duplicates. | Usually faster when duplicates need to be retained. |
+| Removes duplicate rows. | Retains duplicate rows. |
+| Usually requires extra processing. | Usually requires less processing. |
 
-**Example:**
-```sql
-SELECT CITY FROM STUDENT
-UNION
-SELECT CITY FROM EMPLOYEE;
-
-SELECT CITY FROM STUDENT
-UNION ALL
-SELECT CITY FROM EMPLOYEE;
-```
-
-### 42. Difference between IN and EXISTS?
+### ⭐⭐ 36. Difference between IN and EXISTS?
 
 | IN | EXISTS |
 |---|---|
-| Checks whether a value matches a result in a list or subquery. | Checks whether a subquery returns any row. |
-| Compares values. | Checks row existence. |
-
-**Example:**
-```sql
-SELECT *
-FROM EMPLOYEE
-WHERE DEPT_ID IN (
-    SELECT DEPT_ID FROM DEPARTMENT
-);
-```
-
-```sql
-SELECT *
-FROM DEPARTMENT D
-WHERE EXISTS (
-    SELECT 1
-    FROM EMPLOYEE E
-    WHERE E.DEPT_ID = D.DEPT_ID
-);
-```
+| Checks whether a value matches a list or subquery result. | Checks whether a subquery returns any row. |
+| Value comparison. | Existence check. |
 
 ---
 
-## PART 7 – Practical SQL Queries (43–48)
+# PART 6 – Practical SQL Queries
 
-Assume the following table:
-
-**EMPLOYEE**
+Assume the following EMPLOYEE table:
 
 | ID | NAME | SALARY | DEPARTMENT |
 |---|---|---:|---|
@@ -652,7 +357,7 @@ Assume the following table:
 | 4 | Priya | 60000 | HR |
 | 5 | Ravi | 40000 | IT |
 
-### 43. Find the Second-Highest Salary.
+### ⭐ 37. Find the Second-Highest Salary.
 
 ```sql
 SELECT MAX(SALARY)
@@ -663,9 +368,7 @@ WHERE SALARY < (
 );
 ```
 
-**Output:** 50000
-
-### 44. Find the Highest Salary in Each Department.
+### ⭐ 38. Find the Highest Salary in Each Department.
 
 ```sql
 SELECT DEPARTMENT, MAX(SALARY)
@@ -673,14 +376,7 @@ FROM EMPLOYEE
 GROUP BY DEPARTMENT;
 ```
 
-**Output:**
-
-| DEPARTMENT | MAX(SALARY) |
-|---|---:|
-| IT | 50000 |
-| HR | 60000 |
-
-### 45. Find Duplicate Records in a Table.
+### ⭐ 39. Find Duplicate Records in a Table.
 
 ```sql
 SELECT NAME, COUNT(*)
@@ -689,9 +385,7 @@ GROUP BY NAME
 HAVING COUNT(*) > 1;
 ```
 
-**Explanation:** Groups identical names and displays those occurring more than once.
-
-### 46. Find Employees Whose Salary Is NULL.
+### ⭐⭐ 40. Find Employees Whose Salary Is NULL.
 
 ```sql
 SELECT *
@@ -699,9 +393,7 @@ FROM EMPLOYEE
 WHERE SALARY IS NULL;
 ```
 
-**Explanation:** Returns employees whose salary is missing.
-
-### 47. Display the Top 5 Highest-Paid Employees.
+### ⭐ 41. Display the Top 5 Highest-Paid Employees.
 
 ```sql
 SELECT *
@@ -710,9 +402,7 @@ ORDER BY SALARY DESC
 LIMIT 5;
 ```
 
-**Explanation:** Displays the five highest-paid employees.
-
-### 48. Find Employees Earning More Than the Average Salary.
+### ⭐ 42. Find Employees Earning More Than Average Salary.
 
 ```sql
 SELECT *
@@ -723,23 +413,24 @@ WHERE SALARY > (
 );
 ```
 
-**Explanation:** Displays employees whose salary is greater than the overall average salary.
+### ⭐⭐ 43. Find the Nth Highest Salary.
+
+```sql
+SELECT DISTINCT SALARY
+FROM EMPLOYEE
+ORDER BY SALARY DESC
+LIMIT 1 OFFSET 2;
+```
+
+*This example finds the third-highest distinct salary.*
 
 ---
 
-## PART 8 – Additional Important Concepts (49–50)
+# PART 7 – Advanced SQL Concepts
 
-### 49. What is an Index in SQL?
+### ⭐⭐ 44. What is an Index in SQL?
 
 **Definition:** An Index is a database object that helps retrieve records faster.
-
-**Advantages:**
-- Faster data searching.
-- Improves SELECT query performance.
-
-**Disadvantages:**
-- Requires additional storage.
-- Can slow down INSERT, UPDATE and DELETE operations.
 
 **Example:**
 ```sql
@@ -747,7 +438,7 @@ CREATE INDEX idx_name
 ON EMPLOYEE(NAME);
 ```
 
-### 50. What is a View in SQL?
+### ⭐⭐ 45. What is a View in SQL?
 
 **Definition:** A View is a virtual table based on the result of an SQL query.
 
@@ -759,243 +450,69 @@ FROM EMPLOYEE
 WHERE DEPARTMENT = 'IT';
 ```
 
-To access the View:
-```sql
-SELECT * FROM IT_EMPLOYEES;
-```
-
-**Difference between View and Table:**
-
-| View | Table |
-|---|---|
-| Virtual table based on a query. | Stores data in database. |
-| Usually does not store the result data itself. | Stores actual records. |
-| Created using CREATE VIEW. | Created using CREATE TABLE. |
-
----
-
-
-
-
-
-
-# SQL – Important Difference Between Questions
-### BCA Fresher | TCS | Wipro | Infosys | Accenture | Cognizant
-
-## Priority 1 – Must Prepare
-
-### 1. DBMS vs RDBMS
-
-| DBMS | RDBMS |
-|---|---|
-| Manages databases. | Manages relational databases. |
-| Relationships may not be enforced. | Supports relationships using keys. |
-| Example: File-based systems. | Example: MySQL, Oracle. |
-
-### 2. SQL vs MySQL
-
-| SQL | MySQL |
-|---|---|
-| SQL is a query language. | MySQL is an RDBMS. |
-| Used to communicate with databases. | Used to store and manage data. |
-
-### 3. CHAR vs VARCHAR
-
-| CHAR | VARCHAR |
-|---|---|
-| Fixed-length string. | Variable-length string. |
-| Uses fixed storage length. | Uses storage based on actual data length, plus overhead. |
-| Suitable for fixed-size data. | Suitable for variable-size data. |
-
-### 4. DELETE vs DROP vs TRUNCATE
-
-| DELETE | DROP | TRUNCATE |
-|---|---|---|
-| Deletes rows. | Deletes the entire table. | Removes all rows. |
-| Supports WHERE. | Does not support WHERE. | Does not support WHERE. |
-| Table remains. | Table is removed. | Table remains. |
-| DML | DDL | DDL |
-
-### 5. DDL vs DML
-
-| DDL | DML |
-|---|---|
-| Defines database structure. | Modifies table data. |
-| CREATE, ALTER, DROP. | INSERT, UPDATE, DELETE. |
-
-### 6. WHERE vs HAVING
-
-| WHERE | HAVING |
-|---|---|
-| Filters individual rows. | Filters groups. |
-| Applied before GROUP BY. | Applied after GROUP BY. |
-| Cannot directly use aggregate conditions. | Can use aggregate functions. |
-
-### 7. GROUP BY vs ORDER BY
-
-| GROUP BY | ORDER BY |
-|---|---|
-| Groups similar records. | Sorts records. |
-| Commonly used with aggregate functions. | Uses ASC or DESC. |
-
-### 8. Primary Key vs Foreign Key
-
-| Primary Key | Foreign Key |
-|---|---|
-| Uniquely identifies each row. | Establishes relationships between tables. |
-| Cannot contain NULL. | Can contain NULL unless restricted. |
-| Does not allow duplicates. | Allows duplicate values. |
-
-### 9. Primary Key vs Unique Key
-
-| Primary Key | Unique Key |
-|---|---|
-| Uniquely identifies records. | Prevents duplicate values. |
-| Cannot contain NULL. | NULL handling depends on DBMS. |
-| One PRIMARY KEY constraint per table. | Multiple UNIQUE constraints allowed. |
-
-### 10. INNER JOIN vs LEFT JOIN
-
-| INNER JOIN | LEFT JOIN |
-|---|---|
-| Returns matching records only. | Returns all left-table records. |
-| Excludes unmatched records. | Unmatched right-side values become NULL. |
-
-### 11. LEFT JOIN vs RIGHT JOIN
-
-| LEFT JOIN | RIGHT JOIN |
-|---|---|
-| Returns all left-table records. | Returns all right-table records. |
-| Unmatched right values become NULL. | Unmatched left values become NULL. |
-
-### 12. UNION vs UNION ALL
-
-| UNION | UNION ALL |
-|---|---|
-| Combines query results. | Combines query results. |
-| Removes duplicate rows. | Retains duplicate rows. |
-| Usually requires extra processing. | Usually requires less processing. |
-
-### 13. COUNT(*) vs COUNT(Column)
-
-| COUNT(*) | COUNT(Column) |
-|---|---|
-| Counts all rows. | Counts non-NULL values. |
-| Includes rows containing NULL. | Excludes NULL values in that column. |
-
-### 14. JOIN vs Subquery
-
-| JOIN | Subquery |
-|---|---|
-| Combines data from multiple tables. | Uses a query inside another query. |
-| Useful for retrieving related columns. | Useful for filtering and calculations. |
-
-### 15. IN vs EXISTS
-
-| IN | EXISTS |
-|---|---|
-| Checks whether a value matches a list or subquery result. | Checks whether a subquery returns any row. |
-| Value comparison. | Existence check. |
-
----
-
-## Priority 2 – Important
-
-### 16. ALTER vs UPDATE
-
-| ALTER | UPDATE |
-|---|---|
-| Changes table structure. | Changes existing records. |
-| DDL | DML |
-
-### 17. COMMIT vs ROLLBACK
-
-| COMMIT | ROLLBACK |
-|---|---|
-| Saves transaction changes. | Undoes uncommitted changes. |
-| Makes changes permanent. | Reverts transaction changes. |
-
-### 18. Candidate Key vs Super Key
-
-| Candidate Key | Super Key |
-|---|---|
-| Minimal set of columns that uniquely identifies a row. | Any set of columns that uniquely identifies a row. |
-| Contains no unnecessary attributes. | May contain extra attributes. |
-
-### 19. WHERE vs ON
-
-| WHERE | ON |
-|---|---|
-| Filters query results. | Specifies the JOIN matching condition. |
-| Used to filter rows. | Used to connect tables. |
-
-### 20. NULL vs ZERO vs BLANK
-
-| NULL | ZERO | BLANK |
-|---|---|---|
-| Missing or unknown value. | Numeric value 0. | Empty string (''). |
-| Not equal to zero. | Actual number. | A string value. |
-
-### 21. Correlated vs Non-Correlated Subquery
-
-| Correlated | Non-Correlated |
-|---|---|
-| Depends on the outer query. | Independent of the outer query. |
-| Logically evaluated for outer rows. | Can execute independently. |
-
-### 22. View vs Table
+### ⭐⭐ 46. Difference between View and Table?
 
 | View | Table |
 |---|---|
 | Virtual table based on a query. | Stores actual records. |
 | Usually does not store result data itself. | Stores data physically. |
-| Created using CREATE VIEW. | Created using CREATE TABLE. |
 
-### 23. Stored Procedure vs Function
+### ⭐⭐ 47. What is a Stored Procedure?
+
+**Definition:** A Stored Procedure is a group of SQL statements stored in a database and executed when called.
+
+### ⭐⭐ 48. Difference between Stored Procedure and Function?
 
 | Stored Procedure | Function |
 |---|---|
 | Performs a set of operations. | Computes and returns a value. |
-| Can return result sets or output parameters. | Returns a value. |
 | Called using CALL in MySQL. | Can be used in SQL expressions when permitted. |
 
-### 24. Normalization vs Denormalization
+### ⭐⭐ 49. What is a Trigger in SQL?
 
-| Normalization | Denormalization |
+**Definition:** A Trigger is a stored program that automatically executes when a specified database event occurs.
+
+**Example:** Automatically recording changes when an employee's salary is updated.
+
+### ⭐⭐ 50. What are RANK(), DENSE_RANK() and ROW_NUMBER()?
+
+**Definition:** These are window functions used to assign rankings or sequential numbers to rows.
+
+| Function | Purpose |
 |---|---|
-| Reduces data redundancy. | Intentionally introduces redundancy. |
-| Improves data integrity. | Can improve read performance. |
-| Uses related tables. | May combine or duplicate data. |
-
-### 25. RANK vs DENSE_RANK vs ROW_NUMBER
-
-| RANK() | DENSE_RANK() | ROW_NUMBER() |
-|---|---|---|
-| Same rank for ties. | Same rank for ties. | Unique sequential numbers. |
-| Skips subsequent ranks. | Does not skip ranks. | Does not skip numbers. |
+| RANK() | Assigns the same rank to ties and skips subsequent ranks. |
+| DENSE_RANK() | Assigns the same rank to ties without skipping ranks. |
+| ROW_NUMBER() | Assigns a unique sequential number to each row. |
 
 **Example:**
-
-| Salary | RANK | DENSE_RANK | ROW_NUMBER |
-|---:|---:|---:|---:|
-| 50000 | 1 | 1 | 1 |
-| 50000 | 1 | 1 | 2 |
-| 40000 | 3 | 2 | 3 |
-| 30000 | 4 | 3 | 4 |
+```sql
+SELECT NAME, SALARY,
+RANK() OVER (ORDER BY SALARY DESC) AS RANK_NO
+FROM EMPLOYEE;
+```
 
 ---
 
-## Final Revision Priority
+# 🎯 Final SQL Interview Preparation Strategy
 
-- Priority 1: Prepare all 15 thoroughly.
-- Priority 2: Understand all 10 with examples.
-- Practise SQL queries in MySQL Workbench.
-- Explain every difference in your own words.
+| Priority | Topics | Preparation |
+|---|---|---|
+| ⭐ Priority 1 | SQL Fundamentals, Commands, WHERE, HAVING, Functions | Prepare thoroughly. |
+| ⭐ Priority 1 | JOINs, Subqueries, GROUP BY, UNION | Understand with examples. |
+| ⭐ Priority 1 | Second-Highest Salary, Aggregate Queries, Filtering | Practise independently. |
+| ⭐⭐ Priority 2 | String Functions, Date Functions, NULL Handling | Understand important functions. |
+| ⭐⭐ Priority 2 | Index, View, Stored Procedure, Trigger | Learn definitions and examples. |
+| ⭐⭐ Priority 2 | Window Functions, Correlated Subqueries | Practise basic queries. |
 
-## Important Note
+## Important Practice
 
-These 50 questions cover the foundational SQL concepts for BCA fresher interviews. Also practise writing queries independently in MySQL Workbench instead of only memorizing answers.
+- Practise queries in MySQL Workbench.
+- Understand the difference between SQL commands.
+- Write JOIN queries independently.
+- Practise aggregate functions and subqueries.
+- Solve second-highest and Nth-highest salary questions.
+- Understand each query instead of memorizing it.
 
-**Target Companies:** TCS | Wipro | Infosys | Accenture | Cognizant | Capgemini | Deloitte
+**Target Companies:** TCS | Wipro | Infosys | Accenture | Cognizant | Deloitte | Capgemini
 
-**Goal:** Understand the concept, explain it confidently and write the query without help.
+**Goal:** Understand SQL concepts, explain them confidently and write queries independently.
