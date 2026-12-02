@@ -803,8 +803,6 @@ System.out.println("Hello World");
 
 ---
 
-# 6. Java-Specific Interview Questions
-
 ### 1. ⭐ What is JVM?
 JVM (Java Virtual Machine) executes Java bytecode and enables Java programs to run on different platforms.
 
