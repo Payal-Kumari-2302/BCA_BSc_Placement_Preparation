@@ -10,7 +10,7 @@ This README contains short, interview-ready answers based on my
 education, skills and academic project. Technical answers include a
 simple example and a real-world use wherever helpful.
 
-> **Preparation tip:** Understand the answer and explain it naturally.
+> ** Preparation tip:** Understand the answer and explain it naturally.
 > Do not memorize every line word for word. For project questions,
 > describe only the features and tools that are actually present in your
 > project.
@@ -521,4 +521,228 @@ process looks like.
 
 ---
 
+# 💻 C++ – Important Interview Questions & Answers
 
+**Target Companies:** TCS, Wipro, Infosys, Accenture, Cognizant & Deloitte.  
+**For:** BCA Students & Freshers  
+⭐ = Must Prepare
+
+## 1. Introduction to C++
+
+### 1. What is C++?
+
+C++ is a general-purpose, object-oriented programming language used to develop software, games, operating systems, and applications.
+
+### 2. Who Developed C++?
+
+C++ was developed by **Bjarne Stroustrup** at Bell Laboratories.
+
+### 3. History of C++
+
+- C++ was developed by Bjarne Stroustrup in **1979**.
+- Initially, it was called **C with Classes**.
+- In **1983**, it was renamed C++.
+- The first commercial release appeared in **1985**.
+- C++ was developed as an extension of the C programming language.
+
+### 4. Features of C++
+
+1. **Object-Oriented:** Supports classes and objects.
+2. **Platform Independent (Source Code):** The same source code can be compiled on different platforms.
+3. **Fast and Efficient:** Provides high performance.
+4. **Simple and Powerful:** Supports reusable and structured code.
+5. **Memory Management:** Supports dynamic memory allocation.
+6. **Inheritance:** Allows one class to reuse another class's properties.
+7. **Polymorphism:** Allows one interface to perform different tasks.
+8. **Function Overloading:** Allows multiple functions with the same name but different parameters.
+9. **Operator Overloading:** Allows operators to work with user-defined objects.
+10. **Templates:** Support generic programming.
+
+---
+
+## 🔴 C++ Specific Concepts
+
+### 1. ⭐ What is a Namespace?
+
+A namespace is used to organize code and avoid name conflicts.
+
+**Example:**
+```cpp
+namespace MySpace {
+    int x = 10;
+}
+```
+
+**Real-World Example:** Different departments can use the same employee ID without confusion.
+
+### 2. ⭐ What is the Difference Between Pointer and Reference?
+
+A pointer stores a variable's address, while a reference acts as another name for an existing variable.
+
+**Example:**
+```cpp
+int a = 10;
+int *p = &a;
+int &r = a;
+```
+
+**Real-World Example:** A pointer is like storing someone's address, while a reference is like calling that person by another name.
+
+### 3. ⭐ What is a Copy Constructor?
+
+A copy constructor creates a new object by copying an existing object's data.
+
+**Example:**
+```cpp
+Student s2(s1);
+```
+
+**Real-World Example:** Creating a new document by copying an existing document.
+
+### 4. ⭐ What is a Friend Function?
+
+A friend function is a non-member function that can access a class's private and protected members.
+
+**Example:**
+```cpp
+friend void display(Student s);
+```
+
+**Real-World Example:** A trusted person allowed to access restricted information.
+
+### 5. ⭐ What is a Virtual Function?
+
+A virtual function is a member function that supports runtime polymorphism through function overriding.
+
+**Example:**
+```cpp
+virtual void display();
+```
+
+**Real-World Example:** The same command can perform different actions depending on the actual object.
+
+### 6. ⭐ What is a Pure Virtual Function?
+
+A pure virtual function is a function declared with `= 0` that makes a class abstract.
+
+**Example:**
+```cpp
+virtual void show() = 0;
+```
+
+**Real-World Example:** Every vehicle must provide its own implementation of a start operation.
+
+### 7. ⭐ What is Operator Overloading?
+
+Operator overloading allows operators to perform specific operations on user-defined objects.
+
+**Example:**
+```cpp
+obj1 + obj2;
+```
+
+**Real-World Example:** Using the `+` operator to add two complex numbers.
+
+### 8. ⭐ What are Templates in C++?
+
+Templates allow writing generic code that works with different data types.
+
+**Example:**
+```cpp
+template <typename T>
+T add(T a, T b) {
+    return a + b;
+}
+```
+
+**Real-World Example:** A calculator that works with different numeric data types.
+
+### 9. What is the Difference Between Function Template and Class Template?
+
+A function template creates generic functions, while a class template creates generic classes.
+
+**Example:**
+```cpp
+template <typename T>
+T add(T a, T b) {
+    return a + b;
+}
+```
+
+**Real-World Example:** A generic function can add values, while a generic class can store different types of data.
+
+### 10. What is STL (Standard Template Library)?
+
+STL is a C++ library that provides reusable components such as containers, algorithms, and iterators.
+
+**Example:**
+```cpp
+vector<int> v;
+```
+
+**Real-World Example:** Using ready-made tools instead of building everything from scratch.
+
+### 11. What are Iterators in C++?
+
+Iterators are objects used to access and move through elements of containers.
+
+**Example:**
+```cpp
+vector<int>::iterator it;
+```
+
+**Real-World Example:** Moving through items in a collection one by one.
+
+### 12. ⭐ What is the Difference Between `new` and `malloc()`?
+
+`new` is a C++ operator that allocates memory and calls constructors, while `malloc()` allocates raw memory.
+
+**Example:**
+```cpp
+int *p = new int;
+```
+
+**Real-World Example:** `new` creates an object, while `malloc()` reserves raw memory.
+
+### 13. ⭐ What is the Difference Between `delete` and `free()`?
+
+`delete` releases memory allocated using `new`, while `free()` releases memory allocated using `malloc()`.
+
+**Example:**
+```cpp
+delete p;
+```
+
+**Real-World Example:** Both release allocated memory using their matching allocation methods.
+
+### 14. What is the Difference Between Struct and Class in C++?
+
+In C++, both store data and functions, but struct members are public by default, while class members are private by default.
+
+**Example:**
+```cpp
+struct A { int x; };
+class B { int x; };
+```
+
+**Real-World Example:** Both can represent a student record, but they have different default access permissions.
+
+### 15. What is the Difference Between `cin` and `cout`?
+
+`cin` is used to take input, while `cout` is used to display output.
+
+**Example:**
+```cpp
+cin >> age;
+cout << age;
+```
+
+**Real-World Example:** `cin` receives a user's age, and `cout` displays it.
+
+---
+
+## 🎯 Preparation Priority
+
+- ⭐ **Priority 1:** Questions 1–8
+- **Priority 2:** Questions 9–13
+- **Priority 3:** Questions 14–15
