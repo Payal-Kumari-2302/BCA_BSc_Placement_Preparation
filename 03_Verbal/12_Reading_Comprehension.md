@@ -661,7 +661,7 @@ B) Sarcastic and critical
 C) Alarmist and pessimistic  
 D) Overly emotional
 
-### Answer Key – Passage 2
+### Answer Key – Passage 8
 
 | Question | Correct Answer | Explanation |
 |---|---|---|
@@ -692,3 +692,219 @@ D) Overly emotional
 | Deliberate | सोच-समझकर किया गया |
 
 ---
+
+# Passage 09 – The Changing Nature of Work
+
+**Difficulty:** Moderate–Hard  
+**Questions:** 1–5
+
+### Passage
+
+Technology has transformed the way organizations operate. Automation and artificial intelligence have made many routine tasks faster and more efficient. However, this transformation has also raised concerns about job security and the future of employment.
+
+While some traditional roles are disappearing, new opportunities are emerging in fields such as data analysis, cybersecurity, and software development. Employees are increasingly expected to develop new skills and adapt to changing workplace requirements.
+
+Interestingly, technical knowledge alone is no longer sufficient for professional success. Employers also value communication, critical thinking, problem-solving, and teamwork. These abilities help employees collaborate effectively and respond to unexpected challenges.
+
+Therefore, continuous learning has become essential. Individuals who regularly update their skills are more likely to remain competitive in an evolving job market.
+
+### Questions
+
+**Q1. What is the central idea of the passage?**
+
+A. Technology has eliminated most employment opportunities.  
+B. Employees must continuously develop skills to remain relevant.  
+C. Technical knowledge is the only requirement for professional success.  
+D. Traditional jobs are more valuable than modern jobs.
+
+**Q2. According to the passage, which skills do employers increasingly value besides technical knowledge?**
+
+A. Memorization and writing speed  
+B. Physical strength and discipline  
+C. Communication and critical thinking  
+D. Academic qualifications only
+
+**Q3. What can be inferred about automation from the passage?**
+
+A. It only creates unemployment.  
+B. It affects traditional jobs but also creates new opportunities.  
+C. It has no impact on professional careers.  
+D. It reduces the need for learning new skills.
+
+**Q4. The word "competitive" in the passage most nearly means:**
+
+A. Capable of competing successfully  
+B. Unwilling to cooperate  
+C. Difficult to understand  
+D. Resistant to change
+
+**Q5. What is the author's tone?**
+
+A. Critical and negative  
+B. Humorous  
+C. Informative and advisory  
+D. Emotional
+
+### Answer Key – Passage 09
+
+| Question | Correct Answer |
+|---|---|
+| 1 | B |
+| 2 | C |
+| 3 | B |
+| 4 | A |
+| 5 | C |
+
+### Important Vocabulary – Passage 01
+
+| Word/Phrase | English Meaning | Hindi Meaning |
+|---|---|---|
+| Transformed | Changed completely | पूरी तरह बदलना |
+| Automation | Use of machines to perform tasks | स्वचालन |
+| Artificial Intelligence | Intelligence demonstrated by machines | कृत्रिम बुद्धिमत्ता |
+| Routine | Regular or repeated | नियमित |
+| Efficient | Working effectively | कुशल |
+| Concerns | Worries or problems | चिंताएँ |
+| Job Security | Safety of employment | नौकरी की सुरक्षा |
+| Emerging | Beginning to appear | उभरना |
+| Adapt | Adjust to new conditions | अनुकूल होना |
+| Sufficient | Enough | पर्याप्त |
+| Critical Thinking | Careful analysis before making decisions | आलोचनात्मक सोच |
+| Collaborate | Work together | सहयोग करना |
+| Unexpected | Not anticipated | अप्रत्याशित |
+| Continuous | Without stopping | निरंतर |
+| Competitive | Capable of competing successfully | प्रतिस्पर्धी |
+| Evolving | Developing or changing gradually | विकसित होना |
+
+---
+
+# Passage 10 – The Paradox of Technological Progress
+
+**Difficulty:** Hard  
+**Questions:** 1–8
+
+### Passage
+
+In the modern world, technological advancement is frequently regarded as the primary indicator of economic and social development. Organizations across industries are increasingly investing in automation, artificial intelligence, and digital infrastructure to improve productivity and reduce operational costs. Although these innovations have undoubtedly transformed traditional business practices, their long-term consequences are more complicated than they initially appear.
+
+One significant concern is the growing gap between technological development and the ability of the workforce to adapt to it. While machines can perform repetitive tasks with remarkable speed and accuracy, they cannot always replace human judgment, creativity, and emotional intelligence. Consequently, employees whose responsibilities primarily involve routine activities may face difficulties in maintaining their professional relevance. On the other hand, individuals possessing analytical abilities, technological awareness, and problem-solving skills are increasingly finding opportunities in emerging industries.
+
+Another important issue is the assumption that increased productivity automatically leads to improved working conditions. In reality, technological efficiency sometimes creates additional pressure on employees. Digital communication tools allow organizations to remain connected beyond traditional working hours, making it increasingly difficult for individuals to maintain a healthy distinction between professional and personal life. As a result, employees may experience excessive workloads despite having access to advanced technologies.
+
+Furthermore, technological progress does not benefit all sections of society equally. Individuals with limited access to quality education, digital resources, and professional training may struggle to participate in the evolving economy. This creates a situation in which technological innovation, rather than reducing existing inequalities, can unintentionally strengthen them.
+
+Therefore, the real challenge is not simply to develop more advanced technologies but to ensure that their benefits are distributed fairly. Governments, educational institutions, and organizations must work together to promote skill development, digital accessibility, and responsible technological implementation. Ultimately, progress should not be measured exclusively by the sophistication of machines but also by the extent to which technology improves human well-being.
+
+### Questions
+
+**Q1. What is the central argument presented in the passage?**
+
+A. Technological advancement should be restricted to protect traditional employment.  
+B. Economic development depends entirely on automation and digital infrastructure.  
+C. Technological progress must be accompanied by workforce adaptation and social responsibility.  
+D. Organizations should prioritize productivity over employee well-being.
+
+**Q2. Why does the author describe technological progress as a potential source of inequality?**
+
+A. Because advanced machines are generally more expensive than traditional equipment.  
+B. Because individuals with limited educational and digital resources may not benefit equally from technological changes.  
+C. Because technology primarily benefits employees working in government organizations.  
+D. Because technological innovations eliminate the need for professional training.
+
+**Q3. Which of the following assumptions is challenged by the author?**
+
+A. Human creativity remains important in professional environments.  
+B. Digital communication improves organizational connectivity.  
+C. Higher productivity necessarily results in better working conditions.  
+D. Technological advancement creates new employment opportunities.
+
+**Q4. What can be inferred about employees performing repetitive tasks?**
+
+A. They are likely to benefit more from automation than skilled professionals.  
+B. They may need to acquire additional skills to remain employable.  
+C. They are completely incapable of adapting to technological changes.  
+D. They will eventually become unnecessary in every industry.
+
+**Q5. The phrase "healthy distinction between professional and personal life" refers to:**
+
+A. Maintaining a balance between work responsibilities and personal activities.  
+B. Avoiding professional communication completely.  
+C. Prioritizing professional responsibilities over personal interests.  
+D. Separating employees according to their professional qualifications.
+
+**Q6. Which statement best reflects the author's attitude towards technology?**
+
+A. Completely opposed to technological innovation.  
+B. Unconditionally supportive of automation.  
+C. Cautiously optimistic, emphasizing responsible implementation.  
+D. Indifferent towards technological development.
+
+**Q7. What does the word "sophistication" most nearly mean in the final paragraph?**
+
+A. Complexity and advanced development.  
+B. Simplicity and affordability.  
+C. Unnecessary modification.  
+D. Lack of practical usefulness.
+
+**Q8. Which of the following would the author most likely agree with?**
+
+A. Technology should replace human decision-making wherever possible.  
+B. Digital education and skill development should be accessible to everyone.  
+C. Employees should remain dependent on their existing professional skills.  
+D. Organizations should focus exclusively on reducing operational costs.
+
+### Answer Key – Passage 10
+
+| Question | Correct Answer |
+|---|---|
+| 1 | C |
+| 2 | B |
+| 3 | C |
+| 4 | B |
+| 5 | A |
+| 6 | C |
+| 7 | A |
+| 8 | B |
+
+### Important Vocabulary – Passage 10
+
+| Word/Phrase | English Meaning | Hindi Meaning |
+|---|---|---|
+| Paradox | A situation that seems contradictory | विरोधाभास |
+| Advancement | Progress or development | प्रगति |
+| Frequently | Often | अक्सर |
+| Regarded | Considered | माना जाना |
+| Primary | Main or most important | मुख्य |
+| Indicator | A sign or measurement | संकेतक |
+| Infrastructure | Basic systems and facilities | बुनियादी ढाँचा |
+| Productivity | Amount of work produced | उत्पादकता |
+| Operational Costs | Expenses of running a business | संचालन लागत |
+| Innovations | New ideas or methods | नवाचार |
+| Consequences | Results or effects | परिणाम |
+| Workforce | People working in an organization | कार्यबल |
+| Repetitive | Repeated again and again | बार-बार दोहराया जाने वाला |
+| Remarkable | Unusual or impressive | उल्लेखनीय |
+| Accuracy | Correctness | सटीकता |
+| Judgment | Ability to make decisions | निर्णय क्षमता |
+| Creativity | Ability to produce new ideas | रचनात्मकता |
+| Emotional Intelligence | Ability to understand and manage emotions | भावनात्मक बुद्धिमत्ता |
+| Consequently | As a result | परिणामस्वरूप |
+| Responsibilities | Duties or tasks | जिम्मेदारियाँ |
+| Relevance | Importance or usefulness | प्रासंगिकता |
+| Analytical | Related to careful examination | विश्लेषणात्मक |
+| Assumption | Something accepted without proof | धारणा |
+| Automatically | Without human intervention | स्वतः |
+| Distinction | Difference or separation | अंतर |
+| Excessive | More than necessary | अत्यधिक |
+| Inequalities | Unequal conditions or opportunities | असमानताएँ |
+| Unintentionally | Without intending to do something | अनजाने में |
+| Distributed | Shared among people | वितरित |
+| Accessibility | Ability to obtain or use something | सुलभता |
+| Implementation | Process of putting something into action | कार्यान्वयन |
+| Sophistication | Complexity or advanced development | परिष्कार / उन्नत जटिलता |
+| Exclusively | Only | केवल |
+| Well-being | State of being healthy and happy | कल्याण |
+
+---
+
+
