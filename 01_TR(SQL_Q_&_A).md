@@ -71,13 +71,6 @@ SQL and MySQL are related, but they are not the same.
 
 **Example:** `SELECT * FROM STUDENT;` is an SQL query that can be executed in MySQL.
 
-### ⭐⭐ 2. Who developed SQL?
-
-SQL was developed by Donald D. Chamberlin and Raymond F. Boyce at IBM in the 1970s.
-
-### ⭐⭐ 3. What is the history of SQL?
-
-SQL was originally developed at IBM in the 1970s. It was initially called SEQUEL (Structured English Query Language). Later, it was renamed SQL and became an international standard in 1986.
 
 ### ⭐⭐⭐ 4. What are the different types of SQL commands?
 
@@ -120,31 +113,6 @@ DCL (Data Control Language) is used to control database access permissions.
 TCL (Transaction Control Language) is used to manage database transactions.
 
 **Commands:** COMMIT, ROLLBACK, SAVEPOINT.
-
-### ⭐⭐ Features of SQL
-
-1. Easy to learn and use.
-2. Supports data retrieval and manipulation.
-3. Supports multiple users.
-4. Provides data security.
-5. Supports large databases.
-6. Supports data filtering and sorting.
-7. Supports database transactions.
-
-### ⭐⭐ Advantages of SQL
-
-1. Easy to understand.
-2. Retrieves data quickly.
-3. Manages large amounts of data.
-4. Reduces manual data handling.
-5. Supports multiple database operations.
-
-### ⭐⭐ Disadvantages of SQL
-
-1. Different databases may use different SQL syntax.
-2. Complex queries can be difficult to write.
-3. Database performance may decrease with poorly written queries.
-4. SQL databases require proper security and access management.
 
 ---
 
@@ -365,6 +333,13 @@ LIMIT 5;
 
 - GROUP BY: Groups records with common values.
 - ORDER BY: Sorts records.
+
+- | GROUP BY | ORDER BY |
+|---|---|
+| Groups rows having the same values. | Sorts records in ascending or descending order. |
+| Used with aggregate functions like COUNT(), SUM(), AVG(). | Used to sort query results. |
+| Does not sort records by itself. | Sorts records using ASC or DESC. |
+| Used for grouping data. | Used for arranging data. |
 
 **Example:**
 ```sql
