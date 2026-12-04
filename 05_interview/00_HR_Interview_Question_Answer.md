@@ -34,9 +34,9 @@ Thank you!
 
 ### ⭐⭐⭐ 2. Why Should We Hire You?
 
-As a fresher, I have a good academic foundation and a egaer to learn. I am a quick learner, adaptable, and responsible.
+As a fresher, I have a good academic foundation and a willingness to learn. I am a quick learner, adaptable, and responsible.
 
-I am ready to accept new challenges, improve my skills, and contribute consistently.
+I am ready to accept new challenges, improve my skills, and contribute to the organization.
 
 ---
 
@@ -46,7 +46,7 @@ I am ready to accept new challenges, improve my skills, and contribute consisten
 
 My strengths are that I am a quick learner, self-motivated, responsible, and dedicated to my work.
 
-**Weaknesses:**
+**Weakness:**
 
 Sometimes I overthink before making decisions because I want to complete my work accurately. However, I am working on improving my decision-making skills.
 
@@ -110,7 +110,7 @@ I am also familiar with basic web development and interested in learning new tec
 
 ---
 
-### ⭐⭐⭐ 11. Explain Your Final-Year Project.
+### ⭐⭐⭐ 11. Explain Your Academic Project.
 
 My academic project was a Facial Recognition Attendance System developed using Python and SQL.
 
@@ -292,7 +292,130 @@ During that time, I focused on my future goals. After that, I joined BCA to buil
 
 ---
 
-🎯 Goal
+### ⭐ 33. Walk Me Through Your Resume.
+
+My resume includes my educational background, technical skills, and academic project.
+
+I am pursuing BCA and have knowledge of Python, SQL, DBMS, and OOPs concepts. I have also worked on a Facial Recognition Attendance System using Python and SQL.
+
+---
+
+### ⭐ 34. Tell Me About Your Educational Background.
+
+I completed my matriculation from RKSH Amrapara, Pakur, with 87.20% marks.
+
+I completed my intermediate from S.P. College, Dumka, with 82% marks. Currently, I am pursuing BCA from Pakur Polytechnic, affiliated with Jharkhand University of Technology.
+
+---
+
+### ⭐ 35. Tell Me About Your Family Background.
+
+There are four members in my family. My family has always supported me in my education and career goals.
+
+I have learned responsibility, respect, and dedication from my family.
+
+---
+
+### ⭐ 36. What Are Your Hobbies?
+
+My hobbies include learning new things, exploring technology, and improving my technical knowledge.
+
+I also enjoy spending time with my family and friends.
+
+---
+
+### ⭐ 37. What Are Your Interests?
+
+I am interested in programming, problem-solving, and learning new technologies.
+
+I also like exploring how software applications work.
+
+---
+
+### ⭐ 38. Describe Yourself in Three Words.
+
+I would describe myself as:
+
+1. Self-motivated
+2. Responsible
+3. Quick learner
+
+---
+
+### ⭐ 39. What Motivates You?
+
+Learning new things, achieving my goals, and improving myself motivate me.
+
+I feel motivated when I solve a problem and see progress in my work.
+
+---
+
+### ⭐ 40. Why Do You Want to Work in IT?
+
+I want to work in IT because I am interested in computers, technology, and problem-solving.
+
+The IT industry provides opportunities to learn new technologies and build a long-term career.
+
+---
+
+### ⭐ 41. What If You Do Not Get Your Preferred Role?
+
+I will be open to other suitable roles and take them as learning opportunities.
+
+My priority is to gain experience, improve my skills, and contribute to the organization.
+
+---
+
+# 🟣 Part 05 – Additional HR Questions
+
+### ⭐⭐ 42. Why Should We Trust You with This Responsibility?
+
+I am a responsible and dedicated person. I take my work seriously and try to complete every task accurately and on time.
+
+If I face any difficulty, I communicate honestly and ask for guidance when needed.
+
+---
+
+### ⭐⭐ 43. How Did You Solve a Difficult Problem?
+
+When I face a difficult problem, I first try to understand its cause.
+
+Then, I break it into smaller parts, explore possible solutions, and test them until I find the right approach.
+
+---
+
+### ⭐⭐ 44. Tell Me About a Time You Worked in a Team.
+
+During my academic project, I worked with my team members to complete the assigned tasks.
+
+We shared ideas, discussed problems, and helped each other to complete the project successfully.
+
+---
+
+### ⭐⭐ 45. What Will You Do If You Cannot Complete a Task on Time?
+
+I will inform my team leader as early as possible and explain the reason.
+
+I will discuss the remaining work, ask for guidance if needed, and try to complete it as soon as possible.
+
+---
+
+### ⭐⭐ 46. How Do You Learn a New Technology?
+
+I start by understanding the basic concepts of the technology.
+
+Then, I follow tutorials, practise with small examples, and gradually work on practical tasks.
+
+---
+
+### ⭐ 47. What Makes You Different from Other Candidates?
+
+I believe my willingness to learn, responsible attitude, and dedication make me a good candidate.
+
+As a fresher, I may not have professional experience, but I am ready to learn, accept challenges, and give my best.
+
+---
+
+# 🎯 Goal
 
 To prepare confidently for HR interviews, improve communication skills, and develop the confidence required for campus placements and entry-level IT opportunities.
-
