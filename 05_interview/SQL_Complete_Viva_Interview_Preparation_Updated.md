@@ -22,6 +22,42 @@
 SELECT * FROM STUDENT;
 ```
 
+
+### ⭐⭐ Features of SQL
+
+1. Easy to learn and use.
+2. Supports data retrieval and manipulation.
+3. Supports multiple users.
+4. Provides data security.
+5. Supports large databases.
+6. Supports data filtering and sorting.
+7. Supports database transactions.
+
+### ⭐⭐ Advantages of SQL
+
+1. Easy to understand.
+2. Retrieves data quickly.
+3. Manages large amounts of data.
+4. Reduces manual data handling.
+5. Supports multiple database operations.
+
+### ⭐⭐ Disadvantages of SQL
+
+1. Different databases may use different SQL syntax.
+2. Complex queries can be difficult to write.
+3. Database performance may decrease with poorly written queries.
+4. SQL databases require proper security and access management.
+
+
+### ⭐⭐ 2. Who developed SQL?
+
+SQL was developed by Donald D. Chamberlin and Raymond F. Boyce at IBM in the 1970s.
+
+### ⭐⭐ 3. What is the history of SQL?
+
+SQL was originally developed at IBM in the 1970s. It was initially called SEQUEL (Structured English Query Language). Later, it was renamed SQL and became an international standard in 1986.
+
+
 ### ⭐⭐⭐ 2. What is the difference between SQL and MySQL?
 
 SQL and MySQL are related, but they are not the same.
