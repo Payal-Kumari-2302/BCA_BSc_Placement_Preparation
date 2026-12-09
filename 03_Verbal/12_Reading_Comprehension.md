@@ -908,3 +908,212 @@ D. Organizations should focus exclusively on reducing operational costs.
 ---
 
 
+
+
+# Passage-11 – The Changing Nature of Decision-Making
+
+## Passage
+
+In an age where data has become one of the most valuable resources, organisations increasingly rely on analytical tools to guide their decisions. These tools promise accuracy, efficiency and the ability to identify patterns that might otherwise remain unnoticed. However, the growing dependence on data-driven decision-making raises an important question: does having more information necessarily lead to better decisions?
+
+Data, regardless of its volume, cannot independently determine what action should be taken. Every dataset reflects certain assumptions, limitations and methods of collection. If these underlying factors are overlooked, even sophisticated analytical systems may produce misleading conclusions. Furthermore, decision-makers sometimes develop excessive confidence in numerical evidence, assuming that measurable information is automatically more reliable than human judgement.
+
+This does not imply that intuition should replace data. Rather, effective decision-making requires a combination of analytical evidence, contextual understanding and critical evaluation. Data can reveal what is happening, but interpreting why it is happening often requires human insight.
+
+Ultimately, the value of information lies not in its quantity but in the quality of its interpretation.
+
+## Questions
+
+**Q1. What is the primary concern raised by the author?**
+
+A) Organisations are collecting insufficient amounts of data.  
+B) Data-driven decisions can be misleading if their limitations are ignored.  
+C) Human judgement is becoming completely unnecessary.  
+D) Analytical tools are incapable of identifying patterns.
+
+**Q2. What does the author imply by saying that every dataset reflects certain assumptions?**
+
+A) Data collection is always intentionally manipulated.  
+B) Data is entirely dependent on personal opinions.  
+C) The process of collecting data can influence the conclusions drawn from it.  
+D) Numerical information is generally less useful than intuition.
+
+**Q3. Which of the following best explains "excessive confidence in numerical evidence"?**
+
+A) Rejecting all statistical information.  
+B) Treating numerical results as unquestionably correct.  
+C) Avoiding decisions based on measurable information.  
+D) Using multiple sources to verify information.
+
+**Q4. Which statement is NOT supported by the passage?**
+
+A) Data can help identify patterns.  
+B) Human insight can help explain the reasons behind observed patterns.  
+C) Increasing the quantity of data always improves decision-making.  
+D) Analytical tools may produce misleading conclusions.
+
+**Q5. What would be the most appropriate conclusion?**
+
+A) Organisations should eliminate human involvement.  
+B) Intuition should be considered superior to statistical evidence.  
+C) Reliable decisions require both data analysis and critical human interpretation.  
+D) Data collection should be restricted.
+
+## Answer Key
+
+| Question | Answer |
+|---|---|
+| Q1 | B |
+| Q2 | C |
+| Q3 | B |
+| Q4 | C |
+| Q5 | C |
+
+## Important Vocabulary
+
+| Word | Hindi Meaning |
+|---|---|
+| Valuable | मूल्यवान |
+| Resources | संसाधन |
+| Analytical | विश्लेषणात्मक |
+| Accuracy | सटीकता |
+| Efficiency | कार्यक्षमता |
+| Identify | पहचानना |
+| Patterns | पैटर्न / प्रारूप |
+| Dependence | निर्भरता |
+| Necessarily | आवश्यक रूप से |
+| Assumptions | धारणाएँ |
+| Limitations | सीमाएँ |
+| Overlooked | अनदेखा किया गया |
+| Sophisticated | उन्नत / जटिल |
+| Misleading | भ्रामक |
+| Excessive | अत्यधिक |
+| Evidence | साक्ष्य / प्रमाण |
+| Intuition | सहज ज्ञान |
+| Contextual | संदर्भ संबंधी |
+| Evaluation | मूल्यांकन |
+| Interpretation | व्याख्या |
+
+---
+
+# Passage - 12 – The Illusion of Multitasking
+
+## Passage
+
+In contemporary society, multitasking is frequently regarded as a valuable skill. Employees who can manage several responsibilities simultaneously are often considered more productive and efficient. However, research into human cognition suggests that this perception may be misleading.
+
+The human brain does not necessarily process multiple complex tasks simultaneously. Instead, it rapidly switches attention between activities. Although this switching may create the impression of parallel processing, it often comes with a cognitive cost. Each transition requires the brain to reorient itself, potentially reducing concentration and increasing the likelihood of errors.
+
+Interestingly, the negative effects of multitasking are not always immediately noticeable. Individuals may feel productive because they remain continuously occupied, yet the actual quality of their work may deteriorate. This distinction between perceived productivity and measurable performance is particularly important in environments where accuracy and critical thinking are essential.
+
+Nevertheless, multitasking is not entirely ineffective. Certain routine activities can be performed together without significant difficulty, particularly when they require minimal cognitive effort. The real challenge is recognising which tasks demand focused attention and which can be combined efficiently.
+
+Ultimately, productivity should not be measured by the number of activities performed simultaneously, but by the quality and effectiveness of the outcomes achieved.
+
+## Questions
+
+**Q1. What is the central idea of the passage?**
+
+A) Multitasking is essential for professional success.  
+B) Multitasking always reduces the quality of work.  
+C) Perceived productivity through multitasking may differ from actual performance.  
+D) Human brains are incapable of performing routine activities simultaneously.
+
+**Q2. According to the passage, why does task-switching reduce efficiency?**
+
+A) It permanently damages cognitive abilities.  
+B) It requires mental effort to redirect attention between activities.  
+C) It prevents individuals from completing familiar tasks.  
+D) It eliminates the ability to concentrate.
+
+**Q3. What can be inferred about individuals who frequently multitask?**
+
+A) They always recognise when their performance is declining.  
+B) They may mistake being continuously occupied for being productive.  
+C) They perform better in tasks requiring critical thinking.  
+D) They are incapable of completing complex responsibilities.
+
+**Q4. Which of the following best represents the author's perspective?**
+
+A) Multitasking should be completely prohibited.  
+B) All activities require equal levels of concentration.  
+C) Multitasking is useful only when tasks are carefully selected.  
+D) Productivity depends entirely on completing multiple tasks.
+
+**Q5. The word "deteriorate" most nearly means:**
+
+A) Improve  
+B) Stabilise  
+C) Decline  
+D) Accelerate
+
+## Answer Key
+
+| Question | Answer |
+|---|---|
+| Q1 | C |
+| Q2 | B |
+| Q3 | B |
+| Q4 | C |
+| Q5 | C |
+
+## Important Vocabulary
+
+| Word | Hindi Meaning |
+|---|---|
+| Contemporary | समकालीन / वर्तमान |
+| Multitasking | एक साथ कई काम करना |
+| Frequently | अक्सर |
+| Regarded | माना जाना |
+| Responsibilities | जिम्मेदारियाँ |
+| Simultaneously | एक साथ |
+| Cognition | मानसिक प्रक्रिया |
+| Perception | धारणा |
+| Misleading | भ्रामक |
+| Rapidly | तेजी से |
+| Switching | बदलना |
+| Impression | प्रभाव / धारणा |
+| Cognitive | मानसिक |
+| Transition | बदलाव / संक्रमण |
+| Reorient | ध्यान को पुनः व्यवस्थित करना |
+| Concentration | एकाग्रता |
+| Likelihood | संभावना |
+| Deteriorate | बिगड़ना / गिरावट आना |
+| Distinction | अंतर |
+| Measurable | मापने योग्य |
+| Essential | आवश्यक |
+| Ineffective | अप्रभावी |
+| Routine | नियमित |
+| Minimal | न्यूनतम |
+| Outcomes | परिणाम |
+| Accuracy | सटीकता |
+
+---
+
+# Important RC Vocabulary – Revision
+
+| Word | Meaning |
+|---|---|
+| Abundance | प्रचुरता |
+| Advancement | प्रगति |
+| Automation | स्वचालन |
+| Accessibility | पहुँच |
+| Reliability | विश्वसनीयता |
+| Implications | प्रभाव / परिणाम |
+| Inherently | स्वाभाविक रूप से |
+| Adapt | अनुकूल होना |
+| Inequality | असमानता |
+| Productivity | उत्पादकता |
+| Assumption | धारणा |
+| Evidence | प्रमाण |
+| Interpret | व्याख्या करना |
+| Evaluate | मूल्यांकन करना |
+| Decline | गिरावट |
+| Deteriorate | बिगड़ना |
+| Relevant | प्रासंगिक |
+| Sophisticated | उन्नत |
+| Simultaneously | एक साथ |
+| Critical | महत्वपूर्ण / आलोचनात्मक |
+
+---
+
