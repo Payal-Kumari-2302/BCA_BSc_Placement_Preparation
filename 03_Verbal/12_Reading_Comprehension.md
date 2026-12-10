@@ -1117,3 +1117,87 @@ D) Accelerate
 
 ---
 
+# Passage-13 – The Changing Nature of Decision-Making
+
+## Passage
+
+In an age where data has become one of the most valuable resources, organisations increasingly rely on analytical tools to guide their decisions. These tools promise accuracy, efficiency and the ability to identify patterns that might otherwise remain unnoticed. However, the growing dependence on data-driven decision-making raises an important question: does having more information necessarily lead to better decisions?
+
+Data, regardless of its volume, cannot independently determine what action should be taken. Every dataset reflects certain assumptions, limitations and methods of collection. If these underlying factors are overlooked, even sophisticated analytical systems may produce misleading conclusions. Furthermore, decision-makers sometimes develop excessive confidence in numerical evidence, assuming that measurable information is automatically more reliable than human judgement.
+
+This does not imply that intuition should replace data. Rather, effective decision-making requires a combination of analytical evidence, contextual understanding and critical evaluation. Data can reveal what is happening, but interpreting why it is happening often requires human insight.
+
+Ultimately, the value of information lies not in its quantity but in the quality of its interpretation.
+
+## Questions (1–5)
+
+**Q1. What is the primary concern raised by the author?**
+
+A) Organisations are collecting insufficient amounts of data.  
+B) Data-driven decisions can be misleading if their limitations are ignored.  
+C) Human judgement is becoming completely unnecessary.  
+D) Analytical tools are incapable of identifying patterns.
+
+**Q2. What does the author imply by saying that every dataset reflects certain assumptions?**
+
+A) Data collection is always intentionally manipulated.  
+B) Data is entirely dependent on personal opinions.  
+C) The process of collecting data can influence the conclusions drawn from it.  
+D) Numerical information is generally less useful than intuition.
+
+**Q3. Which of the following best explains "excessive confidence in numerical evidence"?**
+
+A) Rejecting all statistical information.  
+B) Treating numerical results as unquestionably correct.  
+C) Avoiding decisions based on measurable information.  
+D) Using multiple sources to verify information.
+
+**Q4. Which statement is NOT supported by the passage?**
+
+A) Data can help identify patterns.  
+B) Human insight can help explain the reasons behind observed patterns.  
+C) Increasing the quantity of data always improves decision-making.  
+D) Analytical tools may produce misleading conclusions.
+
+**Q5. What would be the most appropriate conclusion?**
+
+A) Organisations should eliminate human involvement.  
+B) Intuition should be considered superior to statistical evidence.  
+C) Reliable decisions require both data analysis and critical human interpretation.  
+D) Data collection should be restricted.
+
+## Answer Key – Passage 11
+
+| Question | Correct Answer | Explanation |
+|---|---|---|
+| Q1 | B | 
+| Q2 | C | 
+| Q3 | B | 
+| Q4 | C | 
+| Q5 | C | 
+
+## Important Vocabulary – Passage 11
+
+| Word | Hindi Meaning |
+|---|---|
+| Valuable | मूल्यवान |
+| Resources | संसाधन |
+| Analytical | विश्लेषणात्मक |
+| Accuracy | सटीकता |
+| Efficiency | कार्यक्षमता |
+| Identify | पहचानना |
+| Patterns | पैटर्न / प्रारूप |
+| Dependence | निर्भरता |
+| Necessarily | आवश्यक रूप से |
+| Assumptions | धारणाएँ |
+| Limitations | सीमाएँ |
+| Overlooked | अनदेखा किया गया |
+| Sophisticated | उन्नत / जटिल |
+| Misleading | भ्रामक |
+| Excessive | अत्यधिक |
+| Evidence | साक्ष्य / प्रमाण |
+| Intuition | सहज ज्ञान |
+| Contextual | संदर्भ संबंधी |
+| Evaluation | मूल्यांकन |
+| Interpretation | व्याख्या |
+
