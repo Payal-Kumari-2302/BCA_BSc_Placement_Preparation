@@ -1,48 +1,52 @@
-# 🧠 TCS Reasoning Preparation – BCA Students
+# Reasoning Preparation – BCA Placement
 
-## 1. Verbal Reasoning
+This section covers the most important reasoning topics for BCA students preparing for TCS, Wipro, Infosys, Accenture and other IT placement exams.
 
-1. ⭐⭐⭐ Analogy
-2. ⭐⭐ Classification
-3. ⭐⭐⭐ Coding-Decoding
-4. ⭐⭐⭐ Blood Relations
-5. ⭐⭐⭐ Direction Sense
-6. ⭐⭐⭐ Alphabet & Number Series
-7. ⭐⭐⭐ Ranking & Ordering
-8. ⭐⭐⭐ Syllogism
-9. ⭐⭐⭐ Statement & Conclusion
+## 1. Logical Reasoning
 
-## 2. Non-Verbal Reasoning
+- ⭐ Number Series, Alphabet Series & Alphanumeric Series
+- ⭐ Odd Man Out (Number & Letter)
+- ⭐ Coding-Decoding
+- ⭐ Blood Relations
+- ⭐ Direction Sense
+- ⭐ Seating Arrangement & Data Arrangement
+- ⭐ Puzzles
+- ⭐ Syllogism
+- Analogy
+- Logical Venn Diagrams
+- Mathematical Operations & Symbols
+- Meaningful Word Creation
+- Data Sufficiency
+- Input-Output
 
-1. ⭐⭐⭐ Figure Series
-2. ⭐⭐ Figure Analogy
-3. ⭐⭐ Figure Classification
-4. ⭐⭐ Mirror & Water Images
-5. ⭐⭐ Paper Folding & Cutting
-6. ⭐⭐ Embedded Figures
-7. ⭐⭐⭐ Cube & Dice
-8. ⭐⭐⭐ Pattern Completion
-9. ⭐⭐⭐ Spatial Reasoning
+## 2. Verbal Reasoning
 
-## 3. Logical Reasoning
+- ⭐ Statement & Conclusion
+- ⭐ Statement & Assumption
+- Statement & Argument
+- Statement & Inference
+- Course of Action
+- Cause & Effect
 
-1. ⭐⭐⭐ Seating Arrangement
-2. ⭐⭐⭐ Puzzles
-3. ⭐⭐⭐ Data Sufficiency
-4. ⭐⭐⭐ Logical Venn Diagrams
-5. ⭐⭐⭐ Critical Reasoning
-6. ⭐⭐⭐ Statement & Assumption
-7. ⭐⭐ Cause & Effect
-8. ⭐⭐ Decision Making
-9. ⭐⭐ Input-Output
-10. ⭐⭐⭐ Data Arrangement
+## 3. Non-Verbal Reasoning
+
+- ⭐ Figure Series
+- Figure Analogy
+- Figure Classification
+- ⭐Mirror Image
+- ⭐Water Image
+- ⭐Paper Folding & Cutting
+- Embedded Figures
+- Pattern Completion
+- Counting Figures
+- Cube and Dice
+- Rotation of Figures
 
 ---
 
-### ⭐ Priority Guide
-- ⭐⭐⭐ High Priority – पहले तैयार करें।
-- ⭐⭐ Medium Priority – इसके बाद तैयार करें।
-- ⭐ Low Priority – समय मिलने पर तैयार करें।
+### Priority Legend
 
-**Target:** TCS NQT + Wipro + Infosys + Accenture + Cognizant + Other IT Placements.
+- ⭐ High Priority – Prepare First
+- Normal – Practice After High-Priority Topics
 
+**Goal:** Improve logical thinking, analytical ability and problem-solving skills for IT campus placements.
