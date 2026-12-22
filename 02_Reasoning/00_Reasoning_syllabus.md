@@ -9,6 +9,7 @@ This section covers the important reasoning topics for BCA students preparing fo
 - ⭐ Coding-Decoding
 - ⭐ Seating Arrangement & Data Arrangement
 - ⭐ Puzzles
+- Cause & Effect
 - Analogy
 - Logical Venn Diagrams
 - Mathematical Operations & Symbols
